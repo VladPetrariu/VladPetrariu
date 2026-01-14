@@ -1,3 +1,3 @@
-- UBC CompSci
+- UBC BSc Computer Science
 
 
